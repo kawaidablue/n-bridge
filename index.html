@@ -1,0 +1,640 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>株式会社N-BRIDGE</title>
+    <meta name="format-detection" content="telephone=no" />
+    <!-- favicon/webclipicon -->
+    <link rel="icon" href="img/favicon.png" />
+    <link rel="icon" href="img/favicon.png" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="img/favicon.png" />
+
+    <!-- ogp -->
+    <meta property="og:site_name" content="株式会社N-BRIDGE" />
+    <meta property="og:url" content="#" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="株式会社N-BRIDGE" />
+    <meta property="og:image" content="#" />
+    <meta property="og:locale" content="ja_JP" />
+    <!-- <meta property="fb:app_id" content="AppID"> -->
+    <meta name="twitter:card" content="summary_large_image or summary" />
+    <!-- <meta name="twitter:site" content="@moshamusha2010" /> -->
+    <meta name="robots" content="max-image-preview:none" />
+    <meta name="twitter:image:src" content="#" />
+    <!-- css -->
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/top.css" />
+    <link rel="stylesheet" href="css/main.css" />
+    <!-- js -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"
+      defer
+    ></script>
+    <script src="js/header.js" defer></script>
+    <script src="js/slider.js" defer></script>
+    <script src="js/animation.js" defer></script>
+    <script src="js/video.js" defer></script>
+    <script src="js/hamburger.js" defer></script>
+    <script src="js/lang.js" defer></script>
+    <!-- 場合によって必要 -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <video
+      class="site-bg-video"
+      src="video/maru.mov"
+      autoplay
+      muted
+      loop
+      playsinline
+      aria-hidden="true"
+    ></video>
+    <div class="site-bg-overlay" aria-hidden="true"></div>
+    <header id="header" class="header">
+      <div class="header-wrap">
+        <a href="index.html" class="header-wrap__logo">
+          <div class="header-wrap__logo">
+            <img src="img/logo.png" alt="" />
+          </div>
+        </a>
+        <button
+          type="button"
+          class="hamburger"
+          id="hamburger"
+          aria-label="メニューを開く"
+          aria-expanded="false"
+          aria-controls="globalNav"
+        >
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+        </button>
+        <nav class="header-wrap__nav" id="globalNav">
+          <svg
+            class="header-wrap__nav__wave"
+            viewBox="0 0 1200 900"
+            preserveAspectRatio="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <defs>
+              <linearGradient
+                id="navWaveGradient"
+                x1="0%"
+                y1="100%"
+                x2="100%"
+                y2="0%"
+              >
+                <stop offset="0%" stop-color="#0a3a99" />
+                <stop offset="50%" stop-color="#1e9fdc" />
+                <stop offset="100%" stop-color="#0a3a99" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M -50 700 C 200 380, 480 380, 700 600 C 880 780, 1000 500, 1250 -50"
+              stroke="url(#navWaveGradient)"
+              stroke-width="3"
+              fill="none"
+              stroke-linecap="round"
+            />
+          </svg>
+          <div class="header-wrap__nav__logo" aria-hidden="true">
+            <img src="img/logo.png" alt="" />
+          </div>
+          <ul class="header-wrap__nav__list">
+            <li class="header-wrap__nav__list__list">
+              <a href="company.html" data-ja="Company" data-en="Company"
+                >Company</a
+              >
+            </li>
+            <li class="header-wrap__nav__list__list">
+              <a href="#service" data-ja="Service" data-en="Service">Service</a>
+            </li>
+            <li class="header-wrap__nav__list__list">
+              <a href="news.html" data-ja="News" data-en="News">News</a>
+            </li>
+            <li class="header-wrap__nav__list__list">
+              <a href="contact.html" data-ja="Contact" data-en="Contact"
+                >Contact</a
+              >
+            </li>
+          </ul>
+          <div class="header-wrap__nav__lang" id="langSwitch">
+            <button
+              type="button"
+              class="header-wrap__nav__lang__btn is-active"
+              data-lang="ja"
+            >
+              JA
+            </button>
+            <span class="header-wrap__nav__lang__sep">|</span>
+            <button
+              type="button"
+              class="header-wrap__nav__lang__btn"
+              data-lang="en"
+            >
+              EN
+            </button>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="top">
+        <video
+          class="top__video"
+          src="video/video.mp4"
+          autoplay
+          muted
+          playsinline
+          data-replay-delay="2000"
+        ></video>
+      </section>
+      <section id="about" class="about">
+        <div class="about-wrap __inner">
+          <div class="about-wrap__ttl" data-animate="fade-up">
+            <span
+              class="about-wrap__ttl__sub"
+              data-ja="コンセプト"
+              data-en="Concept"
+            >コンセプト</span>
+            <h2 class="about-wrap__ttl__main">ONLY ONE PRODUCE</h2>
+          </div>
+          <div
+            class="about-wrap__img"
+            data-animate="fade-up"
+            data-animate-delay="200"
+          >
+            <img src="img/about.svg" alt="" />
+          </div>
+          <div
+            class="about-wrap__txt"
+            data-animate="fade-up"
+            data-animate-delay="300"
+          >
+            <p
+              data-ja="N-BRIDGEの「N」は「Network」「Next」「Navigate」のN、<br />BRIDGEにはこれらすべての架け橋でありたいという想いを込めてわたしたちは、<br />常にヒトやモノとのつながりを大切にしながら、<br />日々お客様や社会の課題解決に取り組んでいます。"
+              data-en='The "N" in N-BRIDGE stands for Network, Next, and Navigate.<br />BRIDGE represents our commitment to be the connection across all of these.<br />Valuing connections between people and things,<br />we work daily to solve challenges for our clients and society.'
+            >
+              N-BRIDGEの「N」は「Network」「Next」「Navigate」のN、<br />
+              BRIDGEにはこれらすべての架け橋でありたいという想いを込めてわたしたちは、<br />
+              常にヒトやモノとのつながりを大切にしながら、<br />
+              日々お客様や社会の課題解決に取り組んでいます。
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="service" class="service">
+        <div class="service-wrap __inner">
+          <div class="service-wrap__top">
+            <div class="service-wrap__ttl" data-animate="fade-right">
+              <span
+                class="service-wrap__ttl__sub"
+                data-ja="事業内容"
+                data-en="Our Business"
+              >事業内容</span>
+              <h2 class="service-wrap__ttl__main">Service</h2>
+            </div>
+            <ol class="service-wrap__list">
+              <li class="service-wrap__item" data-animate="fade-up">
+                <div class="service-wrap__item__head">
+                  <span class="service-wrap__item__num">01</span>
+                  <h3
+                    class="service-wrap__item__name"
+                    data-ja="メディア支援"
+                    data-en="Media Support"
+                  >
+                    メディア支援
+                  </h3>
+                </div>
+                <p
+                  class="service-wrap__item__desc"
+                  data-ja="企業や個人のブランディング・認知度向上を目的に、メディアへの効果的なアプローチをサポートします。さらに、露出効果を最大化するための戦略立案やアドバイスも提供し、ターゲットオーディエンスへの訴求力を高め、ブランド価値の向上と市場での競争力強化を図ります。"
+                  data-en="We support effective media approaches to enhance branding and awareness for businesses and individuals. We also provide strategic planning and advice to maximize exposure, strengthening appeal to target audiences and reinforcing brand value and market competitiveness."
+                >
+                  企業や個人のブランディング・認知度向上を目的に、メディアへの効果的なアプローチをサポートします。さらに、露出効果を最大化するための戦略立案やアドバイスも提供し、ターゲットオーディエンスへの訴求力を高め、ブランド価値の向上と市場での競争力強化を図ります。
+                </p>
+              </li>
+              <li class="service-wrap__item" data-animate="fade-up">
+                <div class="service-wrap__item__head">
+                  <span class="service-wrap__item__num">02</span>
+                  <h3
+                    class="service-wrap__item__name"
+                    data-ja="地方創生"
+                    data-en="Regional Revitalization"
+                  >
+                    地方創生
+                  </h3>
+                </div>
+                <p
+                  class="service-wrap__item__desc"
+                  data-ja="地方メディアと協力してメディアプロジェクトを立ち上げ、地域企業や自治体の活性化を図ります。プロジェクトを通して地元企業と自治体や地元の子供たちとのつながりを創出し、企業ブランディングや認知度向上にもつなげます。地域経済の活性化と住民の生活向上を実現し、地方創生に貢献します。"
+                  data-en="In partnership with regional media, we launch media projects to revitalize local businesses and municipalities. Through these projects, we build connections between local companies, governments, and children, enhancing corporate branding and awareness. We contribute to regional revitalization by boosting local economies and improving residents' lives."
+                >
+                  地方メディアと協力してメディアプロジェクトを立ち上げ、地域企業や自治体の活性化を図ります。プロジェクトを通して地元企業と自治体や地元の子供たちとのつながりを創出し、企業ブランディングや認知度向上にもつなげます。地域経済の活性化と住民の生活向上を実現し、地方創生に貢献します。
+                </p>
+              </li>
+              <li class="service-wrap__item" data-animate="fade-up">
+                <div class="service-wrap__item__head">
+                  <span class="service-wrap__item__num">03</span>
+                  <h3
+                    class="service-wrap__item__name"
+                    data-ja="OEM開発"
+                    data-en="OEM Development"
+                  >
+                    OEM開発
+                  </h3>
+                </div>
+                <p
+                  class="service-wrap__item__desc"
+                  data-ja="クリニックが自社ブランドで製品を展開するための開発プロセスをまるっと一括でサポートします。市場調査と製品企画、設計・開発、製造パートナーの選定・管理、品質保証を確保。開発後の販売促進やSNS運用もサポート。迅速かつ効率的に高品質な製品開発をスタートすることが出来ます。"
+                  data-en="We provide end-to-end support for clinics launching their own brand products. From market research, product planning, design, development, manufacturing partner selection and quality assurance, to post-development sales promotion and SNS management. Launch high-quality product development quickly and efficiently."
+                >
+                  クリニックが自社ブランドで製品を展開するための開発プロセスをまるっと一括でサポートします。市場調査と製品企画、設計・開発、製造パートナーの選定・管理、品質保証を確保。開発後の販売促進やSNS運用もサポート。迅速かつ効率的に高品質な製品開発をスタートすることが出来ます。
+                </p>
+              </li>
+              <li class="service-wrap__item" data-animate="fade-up">
+                <div class="service-wrap__item__head">
+                  <span class="service-wrap__item__num">04</span>
+                  <h3
+                    class="service-wrap__item__name"
+                    data-ja="総合プロデュース"
+                    data-en="Total Production"
+                  >
+                    総合プロデュース
+                  </h3>
+                </div>
+                <p
+                  class="service-wrap__item__desc"
+                  data-ja="ロゴデザインからWEBサイト制作、ブランディングまで一貫して対応します。ビジュアルと言葉の力で、企業やブランドの魅力を最大限に引き出し、目的に合わせたトータルプロデュースで、価値ある発信をサポートします。"
+                  data-en="From logo design to website production and branding, we handle everything seamlessly. Through the power of visuals and words, we bring out the maximum appeal of businesses and brands, supporting valuable communication with goal-oriented total production."
+                >
+                  ロゴデザインからWEBサイト制作、ブランディングまで一貫して対応します。ビジュアルと言葉の力で、企業やブランドの魅力を最大限に引き出し、目的に合わせたトータルプロデュースで、価値ある発信をサポートします。
+                </p>
+              </li>
+            </ol>
+          </div>
+          <div class="service-wrap__bottom" data-animate="fade-up">
+            <p class="service-wrap__bottom__lead">
+              <span class="service-wrap__bottom__cross">
+                <span
+                  class="service-wrap__bottom__cross__word"
+                  data-ja="メディア"
+                  data-en="Media"
+                  >メディア</span
+                >
+                <span class="service-wrap__bottom__cross__x">×</span>
+                <span
+                  class="service-wrap__bottom__cross__word"
+                  data-ja="地域"
+                  data-en="Region"
+                  >地域</span
+                >
+                <span class="service-wrap__bottom__cross__x">×</span>
+                <span
+                  class="service-wrap__bottom__cross__word"
+                  data-ja="医療"
+                  data-en="Healthcare"
+                  >医療</span
+                >
+                <span class="service-wrap__bottom__cross__x">×</span>
+                <span
+                  class="service-wrap__bottom__cross__word"
+                  data-ja="グローバル"
+                  data-en="Global"
+                  >グローバル</span
+                >
+              </span>
+            </p>
+            <p
+              class="service-wrap__bottom__txt"
+              data-ja='わたしたちは上記すべての領域を横断しながら、<br />企業・地域・個人の可能性を広げる”つながり”をプロデュースしていきます。<br />様々なモノをつなぐ <span class="service-wrap__bottom__brand">BRIDGE</span> として、<br />多様な”つながり”と”未来”そして”世界”をデザインする架け橋でありたいと考えています。'
+              data-en='Crossing all of these domains,<br />we produce "connections" that expand the possibilities of businesses, regions, and individuals.<br />As a <span class="service-wrap__bottom__brand">BRIDGE</span> linking various things,<br />we aspire to design diverse "connections," "futures," and "worlds."'
+            >
+              わたしたちは上記すべての領域を横断しながら、<br />
+              企業・地域・個人の可能性を広げる”つながり”をプロデュースしていきます。<br />
+              様々なモノをつなぐ
+              <span class="service-wrap__bottom__brand">BRIDGE</span>
+              として、<br />
+              多様な”つながり”と”未来”そして”世界”をデザインする架け橋でありたいと考えています。
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="recruit" id="recruit">
+        <div class="recruit-wrap __inner">
+          <div class="recruit-wrap__ttl" data-animate="fade-up">
+            <span
+              class="recruit-wrap__ttl__sub"
+              data-ja="採用情報"
+              data-en="Recruit"
+            >採用情報</span>
+            <h2 class="recruit-wrap__ttl__main">Recruit</h2>
+          </div>
+          <p
+            class="recruit-wrap__txt"
+            data-animate="fade-up"
+            data-animate-delay="200"
+            data-ja="N-BRIDGEでは、共に働くメンバーを募集しております。<br />熱意に満ち溢れた方、N-BRIDGEの理念に共感した方など<br />積極的に働けるメンバーをお待ちしています。"
+            data-en="At N-BRIDGE, we are looking for members to work alongside us.<br />We welcome passionate individuals who resonate with our vision<br />and are eager to take an active role."
+          >
+            N-BRIDGEでは、共に働くメンバーを募集しております。<br />
+            熱意に満ち溢れた方、N-BRIDGEの理念に共感した方など<br />
+            積極的に働けるメンバーをお待ちしています。
+          </p>
+          <div
+            class="recruit-wrap__action"
+            data-animate="fade-up"
+            data-animate-delay="300"
+          >
+            <a href="contact.html" class="recruit-wrap__btn">
+              <span class="recruit-wrap__btn__txt">Contact</span>
+              <span class="recruit-wrap__btn__arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+      <section id="news" class="news">
+        <div class="news-wrap __inner">
+          <div class="news-wrap__ttl" data-animate="fade-left">
+            <span
+              class="news-wrap__ttl__sub"
+              data-ja="お知らせ"
+              data-en="News"
+            >お知らせ</span>
+            <h2 class="news-wrap__ttl__main">News</h2>
+          </div>
+          <ul class="news-wrap__list">
+            <li class="news-wrap__item" data-animate="fade-up">
+              <a href="single.html" class="news-wrap__item__link">
+                <div class="news-wrap__item__img">
+                  <img src="img/N-BRIDGE-news- thumbnail.png" alt="" />
+                </div>
+                <h3
+                  class="news-wrap__item__ttl"
+                  data-ja="HPリニューアルいたしました！"
+                  data-en="Our website has been renewed!"
+                >
+                  HPリニューアルいたしました！
+                </h3>
+                <div class="news-wrap__item__meta">
+                  <span class="news-wrap__item__cat">#information</span>
+                  <time class="news-wrap__item__date" datetime="2026-01-30"
+                    >2026.01.30</time
+                  >
+                </div>
+              </a>
+            </li>
+            <li class="news-wrap__item" data-animate="fade-up">
+              <a href="single.html" class="news-wrap__item__link">
+                <div class="news-wrap__item__img">
+                  <img src="img/N-BRIDGE-news- thumbnail.png" alt="" />
+                </div>
+                <h3
+                  class="news-wrap__item__ttl"
+                  data-ja="NEWSの題名が入ります"
+                  data-en="News title goes here"
+                >
+                  NEWSの題名が入ります
+                </h3>
+                <div class="news-wrap__item__meta">
+                  <span class="news-wrap__item__cat">#information</span>
+                  <time class="news-wrap__item__date" datetime="2026-01-30"
+                    >2026.01.30</time
+                  >
+                </div>
+              </a>
+            </li>
+            <li class="news-wrap__item" data-animate="fade-up">
+              <a href="single.html" class="news-wrap__item__link">
+                <div class="news-wrap__item__img">
+                  <img src="img/N-BRIDGE-news- thumbnail.png" alt="" />
+                </div>
+                <h3
+                  class="news-wrap__item__ttl"
+                  data-ja="NEWSの題名が入ります"
+                  data-en="News title goes here"
+                >
+                  NEWSの題名が入ります
+                </h3>
+                <div class="news-wrap__item__meta">
+                  <span class="news-wrap__item__cat">#information</span>
+                  <time class="news-wrap__item__date" datetime="2026-01-30"
+                    >2026.01.30</time
+                  >
+                </div>
+              </a>
+            </li>
+            <li class="news-wrap__item" data-animate="fade-up">
+              <a href="single.html" class="news-wrap__item__link">
+                <div class="news-wrap__item__img">
+                  <img src="img/N-BRIDGE-news- thumbnail.png" alt="" />
+                </div>
+                <h3
+                  class="news-wrap__item__ttl"
+                  data-ja="NEWSの題名が入ります"
+                  data-en="News title goes here"
+                >
+                  NEWSの題名が入ります
+                </h3>
+                <div class="news-wrap__item__meta">
+                  <span class="news-wrap__item__cat">#information</span>
+                  <time class="news-wrap__item__date" datetime="2026-01-30"
+                    >2026.01.30</time
+                  >
+                </div>
+              </a>
+            </li>
+          </ul>
+          <div class="news-wrap__more">
+            <a href="news.html" class="news-wrap__btn">
+              <span class="news-wrap__btn__txt">View More</span>
+              <span class="news-wrap__btn__arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+      <section id="works" class="works">
+        <div class="works-wrap">
+          <div class="works-wrap__ttl" data-animate="fade-up">
+            <span
+              class="works-wrap__ttl__sub"
+              data-ja="取材実績"
+              data-en="Featured In"
+            >取材実績</span>
+            <h2 class="works-wrap__ttl__main">Works</h2>
+          </div>
+          <div class="works-wrap__slider" id="worksSlider">
+            <div class="works-wrap__slide">
+              <div class="works-wrap__slide__img">
+                <img src="img/1.png" alt="" />
+              </div>
+            </div>
+            <div class="works-wrap__slide">
+              <div class="works-wrap__slide__img">
+                <img src="img/2.png" alt="" />
+              </div>
+            </div>
+            <div class="works-wrap__slide">
+              <div class="works-wrap__slide__img">
+                <img src="img/3.png" alt="" />
+              </div>
+            </div>
+            <div class="works-wrap__slide">
+              <div class="works-wrap__slide__img">
+                <img src="img/4.png" alt="" />
+              </div>
+            </div>
+            <div class="works-wrap__slide">
+              <div class="works-wrap__slide__img">
+                <img src="img/5.png" alt="" />
+              </div>
+            </div>
+            <div class="works-wrap__slide">
+              <div class="works-wrap__slide__img">
+                <img src="img/6.png" alt="" />
+              </div>
+            </div>
+            <div class="works-wrap__slide">
+              <div class="works-wrap__slide__img">
+                <img src="img/7.png" alt="" />
+              </div>
+            </div>
+            <div class="works-wrap__slide">
+              <div class="works-wrap__slide__img">
+                <img src="img/8.png" alt="" />
+              </div>
+            </div>
+            <div class="works-wrap__slide">
+              <div class="works-wrap__slide__img">
+                <img src="img/3.png" alt="" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="contact" class="contact">
+        <div class="contact-wrap __inner">
+          <h2
+            class="contact-wrap__ttl"
+            data-animate="fade-up"
+            data-ja="CONTACT US"
+            data-en="CONTACT US"
+          >CONTACT US</h2>
+          <p
+            class="contact-wrap__txt"
+            data-animate="fade-up"
+            data-animate-delay="200"
+            data-ja="ご相談やご質問など、どんな些細なことでもお気軽にご連絡ください。"
+            data-en="Feel free to reach out for consultations or inquiries, no matter how small."
+          >
+            ご相談やご質問など、どんな些細なことでもお気軽にご連絡ください。
+          </p>
+          <a
+            href="contact.html"
+            class="contact-wrap__link"
+            data-animate="fade-up"
+            data-animate-delay="300"
+          >
+            <span
+              class="contact-wrap__link__txt"
+              data-ja="お問い合わせはこちら"
+              data-en="Get in touch"
+              >お問い合わせはこちら</span
+            >
+            <span class="contact-wrap__link__arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer-wrap">
+        <div class="footer-wrap__logo">
+          <img src="img/footer_logo.png" alt="N-BRIDGE" />
+        </div>
+        <div class="footer-wrap__body">
+          <nav class="footer-wrap__nav">
+            <ul class="footer-wrap__nav__list">
+              <li><a href="index.html">HOME</a></li>
+              <li><a href="company.html">COMPANY</a></li>
+              <li><a href="#service">SERVICE</a></li>
+              <li><a href="news.html">NEWS</a></li>
+              <li><a href="contact.html">CONTACT</a></li>
+              <li><a href="page-privacy.html">PRIVACY POLICY</a></li>
+            </ul>
+          </nav>
+          <dl class="footer-wrap__info">
+            <div class="footer-wrap__info__row">
+              <dt data-ja="会社名" data-en="Company">会社名</dt>
+              <dd data-ja="株式会社N-BRIDGE" data-en="N-BRIDGE Inc.">
+                株式会社N-BRIDGE
+              </dd>
+            </div>
+            <div class="footer-wrap__info__row">
+              <dt>TEL</dt>
+              <dd>
+                <a href="tel:0362768311" class="footer-wrap__info__tel"
+                  >03-6276-8311</a
+                >
+              </dd>
+            </div>
+            <div class="footer-wrap__info__row">
+              <dt data-ja="CEO" data-en="CEO">CEO</dt>
+              <dd data-ja="坂田悠一郎" data-en="Yuichiro Sakata">坂田悠一郎</dd>
+            </div>
+            <div class="footer-wrap__info__row">
+              <dt data-ja="本社" data-en="Headquarters">本社</dt>
+              <dd>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E4%BB%A3%E5%AE%98%E5%B1%B1%E7%94%BA18-6%20%E3%83%B4%E3%82%A9%E3%83%BC%E3%82%B0%E4%BB%A3%E5%AE%98%E5%B1%B1"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="footer-wrap__info__map"
+                  data-ja="東京都渋谷区代官山町18-6 ヴォーグ代官山 3F"
+                  data-en="18-6 Daikanyama-cho, Shibuya-ku, Tokyo, Vogue Daikanyama 3F"
+                  >東京都渋谷区代官山町18-6 ヴォーグ代官山 3F</a
+                >
+              </dd>
+            </div>
+            <div class="footer-wrap__info__row">
+              <dt data-ja="シンガポール支社" data-en="Singapore Branch">
+                シンガポール支社
+              </dt>
+              <dd>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=20%20Collyer%20Quay%20%2323-01%20Singapore%20049319"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="footer-wrap__info__map"
+                  >20〜 Collyer Quay #23-01 20 Collyer Quay Singapore 049319</a
+                >
+              </dd>
+            </div>
+          </dl>
+        </div>
+        <p class="footer-wrap__copy">© N-BRIDGE .Co All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>

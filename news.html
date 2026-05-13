@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>News｜株式会社N-BRIDGE</title>
+    <meta name="format-detection" content="telephone=no" />
+    <!-- favicon/webclipicon -->
+    <link rel="icon" href="img/favicon.png" />
+    <link rel="icon" href="img/favicon.png" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="img/favicon.png" />
+
+    <!-- ogp -->
+    <meta property="og:site_name" content="株式会社N-BRIDGE" />
+    <meta property="og:url" content="#" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="News｜株式会社N-BRIDGE" />
+    <meta property="og:image" content="#" />
+    <meta property="og:locale" content="ja_JP" />
+    <meta name="twitter:card" content="summary_large_image or summary" />
+    <meta name="robots" content="max-image-preview:none" />
+    <meta name="twitter:image:src" content="#" />
+    <!-- css -->
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/news.css" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/sub.css" />
+    <!-- js -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"
+      defer
+    ></script>
+    <script src="js/header.js" defer></script>
+    <script src="js/animation.js" defer></script>
+    <script src="js/hamburger.js" defer></script>
+    <script src="js/lang.js" defer></script>
+    <script src="js/news-filter.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <video
+      class="site-bg-video"
+      src="video/maru.mov"
+      autoplay
+      muted
+      loop
+      playsinline
+      aria-hidden="true"
+    ></video>
+    <div class="site-bg-overlay" aria-hidden="true"></div>
+    <header id="header" class="header">
+      <div class="header-wrap">
+        <a href="index.html" class="header-wrap__logo">
+          <div class="header-wrap__logo">
+            <img src="img/logo.png" alt="" />
+          </div>
+        </a>
+        <button
+          type="button"
+          class="hamburger"
+          id="hamburger"
+          aria-label="メニューを開く"
+          aria-expanded="false"
+          aria-controls="globalNav"
+        >
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+        </button>
+        <nav class="header-wrap__nav" id="globalNav">
+          <svg
+            class="header-wrap__nav__wave"
+            viewBox="0 0 1200 900"
+            preserveAspectRatio="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <defs>
+              <linearGradient
+                id="navWaveGradient"
+                x1="0%"
+                y1="100%"
+                x2="100%"
+                y2="0%"
+              >
+                <stop offset="0%" stop-color="#0a3a99" />
+                <stop offset="50%" stop-color="#1e9fdc" />
+                <stop offset="100%" stop-color="#0a3a99" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M -50 700 C 200 380, 480 380, 700 600 C 880 780, 1000 500, 1250 -50"
+              stroke="url(#navWaveGradient)"
+              stroke-width="3"
+              fill="none"
+              stroke-linecap="round"
+            />
+          </svg>
+          <div class="header-wrap__nav__logo" aria-hidden="true">
+            <img src="img/logo.png" alt="" />
+          </div>
+          <ul class="header-wrap__nav__list">
+            <li class="header-wrap__nav__list__list">
+              <a href="company.html" data-ja="Company" data-en="Company"
+                >Company</a
+              >
+            </li>
+            <li class="header-wrap__nav__list__list">
+              <a href="index.html#service" data-ja="Service" data-en="Service"
+                >Service</a
+              >
+            </li>
+            <li class="header-wrap__nav__list__list">
+              <a href="news.html" data-ja="News" data-en="News">News</a>
+            </li>
+            <li class="header-wrap__nav__list__list">
+              <a href="contact.html" data-ja="Contact" data-en="Contact"
+                >Contact</a
+              >
+            </li>
+          </ul>
+          <div class="header-wrap__nav__lang" id="langSwitch">
+            <button
+              type="button"
+              class="header-wrap__nav__lang__btn is-active"
+              data-lang="ja"
+            >
+              JA
+            </button>
+            <span class="header-wrap__nav__lang__sep">|</span>
+            <button
+              type="button"
+              class="header-wrap__nav__lang__btn"
+              data-lang="en"
+            >
+              EN
+            </button>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="news-page">
+        <div class="news-page-wrap __subinner">
+          <div class="news-page-wrap__ttl" data-animate="fade-up">
+            <span
+              class="news-page-wrap__ttl__sub"
+              data-ja="お知らせ"
+              data-en="News"
+            >お知らせ</span>
+            <h1 class="news-page-wrap__ttl__main">NEWS</h1>
+          </div>
+          <div class="news-page-wrap__body">
+            <aside class="news-page-wrap__filter" data-animate="fade-up">
+              <ul class="news-page-wrap__filter__list">
+                <li>
+                  <button
+                    type="button"
+                    class="news-page-wrap__filter__btn is-active"
+                    data-filter="all"
+                  >
+                    ALL
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="news-page-wrap__filter__btn"
+                    data-filter="media"
+                  >
+                    MEDIA
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="news-page-wrap__filter__btn"
+                    data-filter="information"
+                  >
+                    INFORMATION
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="news-page-wrap__filter__btn"
+                    data-filter="others"
+                  >
+                    OTHERS
+                  </button>
+                </li>
+              </ul>
+            </aside>
+            <ul
+              class="news-page-wrap__list"
+              data-animate="fade-up"
+              data-animate-delay="200"
+            >
+              <li class="news-page-wrap__item" data-category="information">
+                <a href="single.html" class="news-page-wrap__item__link">
+                  <div class="news-page-wrap__item__img"></div>
+                  <h3
+                    class="news-page-wrap__item__ttl"
+                    data-ja="NEWSの題名が入ります"
+                    data-en="Article title goes here"
+                  >
+                    NEWSの題名が入ります
+                  </h3>
+                  <div class="news-page-wrap__item__meta">
+                    <span class="news-page-wrap__item__cat">#information</span>
+                    <time
+                      class="news-page-wrap__item__date"
+                      datetime="2026-01-30"
+                      >2026.01.30</time
+                    >
+                  </div>
+                </a>
+              </li>
+              <li class="news-page-wrap__item" data-category="media">
+                <a href="single.html" class="news-page-wrap__item__link">
+                  <div class="news-page-wrap__item__img"></div>
+                  <h3
+                    class="news-page-wrap__item__ttl"
+                    data-ja="NEWSの題名が入ります"
+                    data-en="Article title goes here"
+                  >
+                    NEWSの題名が入ります
+                  </h3>
+                  <div class="news-page-wrap__item__meta">
+                    <span class="news-page-wrap__item__cat">#media</span>
+                    <time
+                      class="news-page-wrap__item__date"
+                      datetime="2026-01-30"
+                      >2026.01.30</time
+                    >
+                  </div>
+                </a>
+              </li>
+              <li class="news-page-wrap__item" data-category="information">
+                <a href="single.html" class="news-page-wrap__item__link">
+                  <div class="news-page-wrap__item__img"></div>
+                  <h3
+                    class="news-page-wrap__item__ttl"
+                    data-ja="NEWSの題名が入ります"
+                    data-en="Article title goes here"
+                  >
+                    NEWSの題名が入ります
+                  </h3>
+                  <div class="news-page-wrap__item__meta">
+                    <span class="news-page-wrap__item__cat">#information</span>
+                    <time
+                      class="news-page-wrap__item__date"
+                      datetime="2026-01-30"
+                      >2026.01.30</time
+                    >
+                  </div>
+                </a>
+              </li>
+              <li class="news-page-wrap__item" data-category="others">
+                <a href="single.html" class="news-page-wrap__item__link">
+                  <div class="news-page-wrap__item__img"></div>
+                  <h3
+                    class="news-page-wrap__item__ttl"
+                    data-ja="NEWSの題名が入ります"
+                    data-en="Article title goes here"
+                  >
+                    NEWSの題名が入ります
+                  </h3>
+                  <div class="news-page-wrap__item__meta">
+                    <span class="news-page-wrap__item__cat">#others</span>
+                    <time
+                      class="news-page-wrap__item__date"
+                      datetime="2026-01-30"
+                      >2026.01.30</time
+                    >
+                  </div>
+                </a>
+              </li>
+              <li class="news-page-wrap__item" data-category="information">
+                <a href="single.html" class="news-page-wrap__item__link">
+                  <div class="news-page-wrap__item__img"></div>
+                  <h3
+                    class="news-page-wrap__item__ttl"
+                    data-ja="NEWSの題名が入ります"
+                    data-en="Article title goes here"
+                  >
+                    NEWSの題名が入ります
+                  </h3>
+                  <div class="news-page-wrap__item__meta">
+                    <span class="news-page-wrap__item__cat">#information</span>
+                    <time
+                      class="news-page-wrap__item__date"
+                      datetime="2026-01-30"
+                      >2026.01.30</time
+                    >
+                  </div>
+                </a>
+              </li>
+              <li class="news-page-wrap__item" data-category="media">
+                <a href="single.html" class="news-page-wrap__item__link">
+                  <div class="news-page-wrap__item__img"></div>
+                  <h3
+                    class="news-page-wrap__item__ttl"
+                    data-ja="NEWSの題名が入ります"
+                    data-en="Article title goes here"
+                  >
+                    NEWSの題名が入ります
+                  </h3>
+                  <div class="news-page-wrap__item__meta">
+                    <span class="news-page-wrap__item__cat">#media</span>
+                    <time
+                      class="news-page-wrap__item__date"
+                      datetime="2026-01-30"
+                      >2026.01.30</time
+                    >
+                  </div>
+                </a>
+              </li>
+              <li class="news-page-wrap__item" data-category="information">
+                <a href="single.html" class="news-page-wrap__item__link">
+                  <div class="news-page-wrap__item__img"></div>
+                  <h3
+                    class="news-page-wrap__item__ttl"
+                    data-ja="NEWSの題名が入ります"
+                    data-en="Article title goes here"
+                  >
+                    NEWSの題名が入ります
+                  </h3>
+                  <div class="news-page-wrap__item__meta">
+                    <span class="news-page-wrap__item__cat">#information</span>
+                    <time
+                      class="news-page-wrap__item__date"
+                      datetime="2026-01-30"
+                      >2026.01.30</time
+                    >
+                  </div>
+                </a>
+              </li>
+              <li class="news-page-wrap__item" data-category="others">
+                <a href="single.html" class="news-page-wrap__item__link">
+                  <div class="news-page-wrap__item__img"></div>
+                  <h3
+                    class="news-page-wrap__item__ttl"
+                    data-ja="NEWSの題名が入ります"
+                    data-en="Article title goes here"
+                  >
+                    NEWSの題名が入ります
+                  </h3>
+                  <div class="news-page-wrap__item__meta">
+                    <span class="news-page-wrap__item__cat">#others</span>
+                    <time
+                      class="news-page-wrap__item__date"
+                      datetime="2026-01-30"
+                      >2026.01.30</time
+                    >
+                  </div>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section id="contact" class="contact">
+        <div class="contact-wrap __inner">
+          <h2
+            class="contact-wrap__ttl"
+            data-animate="fade-up"
+            data-ja="CONTACT US"
+            data-en="CONTACT US"
+          >CONTACT US</h2>
+          <p
+            class="contact-wrap__txt"
+            data-animate="fade-up"
+            data-animate-delay="200"
+            data-ja="ご相談やご質問など、どんな些細なことでもお気軽にご連絡ください。"
+            data-en="Feel free to reach out for consultations or inquiries, no matter how small."
+          >
+            ご相談やご質問など、どんな些細なことでもお気軽にご連絡ください。
+          </p>
+          <a
+            href="contact.html"
+            class="contact-wrap__link"
+            data-animate="fade-up"
+            data-animate-delay="300"
+          >
+            <span
+              class="contact-wrap__link__txt"
+              data-ja="お問い合わせはこちら"
+              data-en="Get in touch"
+              >お問い合わせはこちら</span
+            >
+            <span class="contact-wrap__link__arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer-wrap">
+        <div class="footer-wrap__logo">
+          <img src="img/footer_logo.png" alt="N-BRIDGE" />
+        </div>
+        <div class="footer-wrap__body">
+          <nav class="footer-wrap__nav">
+            <ul class="footer-wrap__nav__list">
+              <li><a href="index.html">HOME</a></li>
+              <li><a href="company.html">COMPANY</a></li>
+              <li><a href="index.html#service">SERVICE</a></li>
+              <li><a href="news.html">NEWS</a></li>
+              <li><a href="contact.html">CONTACT</a></li>
+              <li><a href="page-privacy.html">PRIVACY POLICY</a></li>
+            </ul>
+          </nav>
+          <dl class="footer-wrap__info">
+            <div class="footer-wrap__info__row">
+              <dt data-ja="会社名" data-en="Company">会社名</dt>
+              <dd data-ja="株式会社N-BRIDGE" data-en="N-BRIDGE Inc.">
+                株式会社N-BRIDGE
+              </dd>
+            </div>
+            <div class="footer-wrap__info__row">
+              <dt>TEL</dt>
+              <dd>
+                <a href="tel:0362768311" class="footer-wrap__info__tel"
+                  >03-6276-8311</a
+                >
+              </dd>
+            </div>
+            <div class="footer-wrap__info__row">
+              <dt data-ja="CEO" data-en="CEO">CEO</dt>
+              <dd data-ja="坂田悠一郎" data-en="Yuichiro Sakata">坂田悠一郎</dd>
+            </div>
+          </dl>
+        </div>
+        <p class="footer-wrap__copy">© N-BRIDGE .Co All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>

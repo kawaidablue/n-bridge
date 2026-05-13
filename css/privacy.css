@@ -1,0 +1,209 @@
+@charset "UTF-8";
+
+.privacy-page {
+  padding: 100px 0 120px;
+  background-color: rgba(255, 255, 255, 0.3);
+}
+.privacy-page-wrap {
+  padding-top: 60px;
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+.privacy-page-wrap__ttl {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+.privacy-page-wrap__ttl__sub {
+  font-family: var(--font-ja);
+  font-size: 13px;
+  letter-spacing: 0.2em;
+  font-weight: 500;
+  padding-left: 0.2em;
+  opacity: 0.6;
+}
+.privacy-page-wrap__ttl__main {
+  font-family: var(--font-display);
+  font-size: clamp(56px, 8vw, 100px);
+  line-height: 1;
+  letter-spacing: 0.04em;
+  position: relative;
+  padding-bottom: 24px;
+  margin: 0;
+}
+.privacy-page-wrap__ttl__main::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60px;
+  height: 2px;
+  background-color: var(--color-blue);
+}
+
+.privacy-page-wrap__lead {
+  font-size: 15px;
+  line-height: 2;
+  color: #000000;
+  margin: 0 0 72px;
+  padding-bottom: 56px;
+  border-bottom: 1px solid #ddd;
+}
+
+.privacy-page-wrap__list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+}
+
+.privacy-page-wrap__item {
+  display: block;
+}
+
+.privacy-page-wrap__item__ttl {
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #1e1e1e;
+  line-height: 1.5;
+  margin: 0 0 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e5e5e5;
+}
+.privacy-page-wrap__item__num {
+  font-family: var(--font-display);
+  font-size: 24px;
+  letter-spacing: 0.08em;
+  color: var(--color-blue);
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.privacy-page-wrap__item__body {
+  font-size: 15px;
+  line-height: 2;
+  color: #000000;
+}
+.privacy-page-wrap__item__body p {
+  margin: 0 0 16px;
+}
+.privacy-page-wrap__item__body p:last-child {
+  margin-bottom: 0;
+}
+.privacy-page-wrap__item__body ul {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.privacy-page-wrap__item__body ul li {
+  position: relative;
+  padding-left: 20px;
+}
+.privacy-page-wrap__item__body ul li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.95em;
+  width: 8px;
+  height: 1px;
+  background-color: var(--color-blue);
+}
+
+.privacy-page-wrap__contact {
+  margin: 24px 0 0;
+  padding: 28px 32px;
+  background-color: rgba(30, 95, 207, 0.05);
+  border-left: 3px solid var(--color-blue);
+}
+.privacy-page-wrap__contact__row {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 16px;
+  padding: 10px 0;
+}
+.privacy-page-wrap__contact__row + .privacy-page-wrap__contact__row {
+  border-top: 1px dashed rgba(30, 95, 207, 0.15);
+}
+.privacy-page-wrap__contact dt {
+  font-family: var(--font-en);
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  color: #888;
+  padding-top: 6px;
+  font-weight: 500;
+}
+.privacy-page-wrap__contact dd {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.8;
+  color: #1e1e1e;
+}
+.privacy-page-wrap__contact dd a {
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition:
+    color 0.3s ease,
+    border-color 0.3s ease;
+}
+.privacy-page-wrap__contact dd a:hover {
+  color: var(--color-blue);
+  border-bottom-color: var(--color-blue);
+}
+
+.privacy-page-wrap__date {
+  text-align: right;
+  font-family: var(--font-en);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  color: #888;
+  margin: 0;
+  padding-top: 32px;
+  border-top: 1px solid #ddd;
+}
+
+@media (max-width: 720px) {
+  .privacy-page {
+    padding: 80px 0 100px;
+  }
+  .privacy-page-wrap__lead {
+    font-size: 14px;
+    margin-bottom: 56px;
+    padding-bottom: 40px;
+  }
+  .privacy-page-wrap__list {
+    gap: 44px;
+  }
+  .privacy-page-wrap__item__ttl {
+    font-size: 17px;
+    gap: 14px;
+  }
+  .privacy-page-wrap__item__num {
+    font-size: 20px;
+  }
+  .privacy-page-wrap__item__body {
+    font-size: 14px;
+  }
+  .privacy-page-wrap__contact {
+    padding: 20px 22px;
+  }
+  .privacy-page-wrap__contact__row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .privacy-page-wrap__contact dt {
+    padding-top: 0;
+  }
+}

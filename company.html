@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>株式会社N-BRIDGE</title>
+    <meta name="format-detection" content="telephone=no" />
+    <!-- favicon/webclipicon -->
+    <link rel="icon" href="img/favicon.png" />
+    <link rel="icon" href="img/favicon.png" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="img/favicon.png" />
+
+    <!-- ogp -->
+    <meta property="og:site_name" content="株式会社N-BRIDGE" />
+    <meta property="og:url" content="#" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="株式会社N-BRIDGE" />
+    <meta property="og:image" content="#" />
+    <meta property="og:locale" content="ja_JP" />
+    <!-- <meta property="fb:app_id" content="AppID"> -->
+    <meta name="twitter:card" content="summary_large_image or summary" />
+    <!-- <meta name="twitter:site" content="@moshamusha2010" /> -->
+    <meta name="robots" content="max-image-preview:none" />
+    <meta name="twitter:image:src" content="#" />
+    <!-- css -->
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/company.css" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/sub.css" />
+    <!-- js -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"
+      defer
+    ></script>
+    <script src="js/header.js" defer></script>
+    <script src="js/slider.js" defer></script>
+    <script src="js/animation.js" defer></script>
+    <script src="js/video.js" defer></script>
+    <script src="js/hamburger.js" defer></script>
+    <script src="js/lang.js" defer></script>
+    <!-- 場合によって必要 -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <video
+      class="site-bg-video"
+      src="video/maru.mov"
+      autoplay
+      muted
+      loop
+      playsinline
+      aria-hidden="true"
+    ></video>
+    <div class="site-bg-overlay" aria-hidden="true"></div>
+    <header id="header" class="header">
+      <div class="header-wrap">
+        <a href="index.html" class="header-wrap__logo">
+          <div class="header-wrap__logo">
+            <img src="img/logo.png" alt="" />
+          </div>
+        </a>
+        <button
+          type="button"
+          class="hamburger"
+          id="hamburger"
+          aria-label="メニューを開く"
+          aria-expanded="false"
+          aria-controls="globalNav"
+        >
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+        </button>
+        <nav class="header-wrap__nav" id="globalNav">
+          <svg
+            class="header-wrap__nav__wave"
+            viewBox="0 0 1200 900"
+            preserveAspectRatio="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <defs>
+              <linearGradient
+                id="navWaveGradient"
+                x1="0%"
+                y1="100%"
+                x2="100%"
+                y2="0%"
+              >
+                <stop offset="0%" stop-color="#0a3a99" />
+                <stop offset="50%" stop-color="#1e9fdc" />
+                <stop offset="100%" stop-color="#0a3a99" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M -50 700 C 200 380, 480 380, 700 600 C 880 780, 1000 500, 1250 -50"
+              stroke="url(#navWaveGradient)"
+              stroke-width="3"
+              fill="none"
+              stroke-linecap="round"
+            />
+          </svg>
+          <div class="header-wrap__nav__logo" aria-hidden="true">
+            <img src="img/logo.png" alt="" />
+          </div>
+          <ul class="header-wrap__nav__list">
+            <li class="header-wrap__nav__list__list">
+              <a href="company.html" data-ja="Company" data-en="Company"
+                >Company</a
+              >
+            </li>
+            <li class="header-wrap__nav__list__list">
+              <a href="index.html#service" data-ja="Service" data-en="Service"
+                >Service</a
+              >
+            </li>
+            <li class="header-wrap__nav__list__list">
+              <a href="news.html" data-ja="News" data-en="News">News</a>
+            </li>
+            <li class="header-wrap__nav__list__list">
+              <a href="contact.html" data-ja="Contact" data-en="Contact"
+                >Contact</a
+              >
+            </li>
+          </ul>
+          <div class="header-wrap__nav__lang" id="langSwitch">
+            <button
+              type="button"
+              class="header-wrap__nav__lang__btn is-active"
+              data-lang="ja"
+            >
+              JA
+            </button>
+            <span class="header-wrap__nav__lang__sep">|</span>
+            <button
+              type="button"
+              class="header-wrap__nav__lang__btn"
+              data-lang="en"
+            >
+              EN
+            </button>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="company">
+        <div class="company-wrap __subinner">
+          <div class="company-wrap__ttl" data-animate="fade-up">
+            <span
+              class="company-wrap__ttl__sub"
+              data-ja="会社概要"
+              data-en="Company"
+            >会社概要</span>
+            <h1 class="company-wrap__ttl__main">COMPANY</h1>
+          </div>
+          <dl
+            class="company-wrap__info"
+            data-animate="fade-up"
+            data-animate-delay="200"
+          >
+            <div class="company-wrap__info__row">
+              <dt data-ja="会社名" data-en="Company">会社名</dt>
+              <dd data-ja="株式会社N-BRIDGE" data-en="N-BRIDGE Inc.">
+                株式会社N-BRIDGE
+              </dd>
+            </div>
+            <div class="company-wrap__info__row">
+              <dt data-ja="本社/支社" data-en="HQ / Branch">本社/支社</dt>
+              <dd
+                data-ja="東京本社/シンガポール支社"
+                data-en="Tokyo HQ / Singapore Branch"
+              >
+                東京本社/シンガポール支社
+              </dd>
+            </div>
+            <div class="company-wrap__info__row">
+              <dt data-ja="設立" data-en="Established">設立</dt>
+              <dd data-ja="2023年5月" data-en="May 2023">2023年5月</dd>
+            </div>
+            <div class="company-wrap__info__row">
+              <dt data-ja="所在地" data-en="Address">所在地</dt>
+              <dd>
+                <span
+                  class="company-wrap__info__addr"
+                  data-ja='東京本社：<a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E4%BB%A3%E5%AE%98%E5%B1%B1%E7%94%BA18-6%20%E3%83%B4%E3%82%A9%E3%83%BC%E3%82%B0%E4%BB%A3%E5%AE%98%E5%B1%B1" target="_blank" rel="noopener noreferrer" class="footer-wrap__info__map">東京都渋谷区代官山町18-6 ヴォーグ代官山 3F</a>'
+                  data-en='Tokyo HQ: <a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E4%BB%A3%E5%AE%98%E5%B1%B1%E7%94%BA18-6%20%E3%83%B4%E3%82%A9%E3%83%BC%E3%82%B0%E4%BB%A3%E5%AE%98%E5%B1%B1" target="_blank" rel="noopener noreferrer" class="footer-wrap__info__map">18-6 Daikanyama-cho, Shibuya-ku, Tokyo, Vogue Daikanyama 3F</a>'
+                >
+                  東京本社：<a
+                    href="https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E4%BB%A3%E5%AE%98%E5%B1%B1%E7%94%BA18-6%20%E3%83%B4%E3%82%A9%E3%83%BC%E3%82%B0%E4%BB%A3%E5%AE%98%E5%B1%B1"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="footer-wrap__info__map"
+                    >東京都渋谷区代官山町18-6 ヴォーグ代官山 3F</a
+                  >
+                </span>
+                <span
+                  class="company-wrap__info__addr"
+                  data-ja='シンガポール支社：<a href="https://www.google.com/maps/search/?api=1&amp;query=20%20Collyer%20Quay%20%2323-01%20Singapore%20049319" target="_blank" rel="noopener noreferrer" class="footer-wrap__info__map">20〜 Collyer Quay #23-01 20 Collyer Quay Singapore 049319</a>'
+                  data-en='Singapore Branch: <a href="https://www.google.com/maps/search/?api=1&amp;query=20%20Collyer%20Quay%20%2323-01%20Singapore%20049319" target="_blank" rel="noopener noreferrer" class="footer-wrap__info__map">20 Collyer Quay #23-01, Singapore 049319</a>'
+                >
+                  シンガポール支社：<a
+                    href="https://www.google.com/maps/search/?api=1&query=20%20Collyer%20Quay%20%2323-01%20Singapore%20049319"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="footer-wrap__info__map"
+                    >20〜 Collyer Quay #23-01 20 Collyer Quay Singapore
+                    049319</a
+                  >
+                </span>
+              </dd>
+            </div>
+            <div class="company-wrap__info__row">
+              <dt>TEL</dt>
+              <dd>
+                <a href="tel:0362768311" class="footer-wrap__info__tel"
+                  >03-6276-8311</a
+                >
+              </dd>
+            </div>
+            <div class="company-wrap__info__row">
+              <dt data-ja="CEO" data-en="CEO">CEO</dt>
+              <dd data-ja="坂田悠一郎" data-en="Yuichiro Sakata">坂田悠一郎</dd>
+            </div>
+            <div class="company-wrap__info__row">
+              <dt data-ja="事業内容" data-en="Business">事業内容</dt>
+              <dd
+                data-ja="メディア出演支援、地方創生支援、OEM開発支援、総合プロデュース支援"
+                data-en="Media appearance support, regional revitalization, OEM development support, total production support"
+              >
+                メディア出演支援、地方創生支援、OEM開発支援、総合プロデュース支援
+              </dd>
+            </div>
+          </dl>
+          <div
+            class="company-wrap__map"
+            data-animate="fade-up"
+            data-animate-delay="200"
+          >
+            <iframe
+              src="https://maps.google.com/maps?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E4%BB%A3%E5%AE%98%E5%B1%B1%E7%94%BA18-6&output=embed"
+              loading="lazy"
+              title="N-BRIDGE 東京本社の地図"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+      <section id="contact" class="contact">
+        <div class="contact-wrap __inner">
+          <h2 class="contact-wrap__ttl" data-animate="fade-up">CONTACT US</h2>
+          <p
+            class="contact-wrap__txt"
+            data-animate="fade-up"
+            data-animate-delay="200"
+            data-ja="ご相談やご質問など、どんな些細なことでもお気軽にご連絡ください。"
+            data-en="Feel free to reach out for consultations or inquiries, no matter how small."
+          >
+            ご相談やご質問など、どんな些細なことでもお気軽にご連絡ください。
+          </p>
+          <a
+            href="contact.html"
+            class="contact-wrap__link"
+            data-animate="fade-up"
+            data-animate-delay="300"
+          >
+            <span
+              class="contact-wrap__link__txt"
+              data-ja="お問い合わせはこちら"
+              data-en="Get in touch"
+              >お問い合わせはこちら</span
+            >
+            <span class="contact-wrap__link__arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer-wrap">
+        <div class="footer-wrap__logo">
+          <img src="img/footer_logo.png" alt="N-BRIDGE" />
+        </div>
+        <div class="footer-wrap__body">
+          <nav class="footer-wrap__nav">
+            <ul class="footer-wrap__nav__list">
+              <li><a href="index.html">HOME</a></li>
+              <li><a href="company.html">COMPANY</a></li>
+              <li><a href="index.html#service">SERVICE</a></li>
+              <li><a href="news.html">NEWS</a></li>
+              <li><a href="contact.html">CONTACT</a></li>
+              <li><a href="page-privacy.html">PRIVACY POLICY</a></li>
+            </ul>
+          </nav>
+          <dl class="footer-wrap__info">
+            <div class="footer-wrap__info__row">
+              <dt data-ja="会社名" data-en="Company">会社名</dt>
+              <dd data-ja="株式会社N-BRIDGE" data-en="N-BRIDGE Inc.">
+                株式会社N-BRIDGE
+              </dd>
+            </div>
+            <div class="footer-wrap__info__row">
+              <dt>TEL</dt>
+              <dd>
+                <a href="tel:0362768311" class="footer-wrap__info__tel"
+                  >03-6276-8311</a
+                >
+              </dd>
+            </div>
+            <div class="footer-wrap__info__row">
+              <dt data-ja="CEO" data-en="CEO">CEO</dt>
+              <dd data-ja="坂田悠一郎" data-en="Yuichiro Sakata">坂田悠一郎</dd>
+            </div>
+            <div class="footer-wrap__info__row">
+              <dt data-ja="本社" data-en="Headquarters">本社</dt>
+              <dd>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E4%BB%A3%E5%AE%98%E5%B1%B1%E7%94%BA18-6%20%E3%83%B4%E3%82%A9%E3%83%BC%E3%82%B0%E4%BB%A3%E5%AE%98%E5%B1%B1"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="footer-wrap__info__map"
+                  data-ja="東京都渋谷区代官山町18-6 ヴォーグ代官山 3F"
+                  data-en="18-6 Daikanyama-cho, Shibuya-ku, Tokyo, Vogue Daikanyama 3F"
+                  >東京都渋谷区代官山町18-6 ヴォーグ代官山 3F</a
+                >
+              </dd>
+            </div>
+            <div class="footer-wrap__info__row">
+              <dt data-ja="シンガポール支社" data-en="Singapore Branch">
+                シンガポール支社
+              </dt>
+              <dd>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=20%20Collyer%20Quay%20%2323-01%20Singapore%20049319"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="footer-wrap__info__map"
+                  >20〜 Collyer Quay #23-01 20 Collyer Quay Singapore 049319</a
+                >
+              </dd>
+            </div>
+          </dl>
+        </div>
+        <p class="footer-wrap__copy">© N-BRIDGE .Co All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>

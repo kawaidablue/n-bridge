@@ -1,0 +1,15 @@
+@charset "UTF-8";
+.__subinner {
+  max-width: 1000px;
+  margin: 0 auto;
+  width: 92%;
+}
+.contact {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+@media (max-width: 720px) {
+  .__subinner {
+    width: 90%;
+  }
+}
