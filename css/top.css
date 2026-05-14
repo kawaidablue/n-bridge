@@ -561,14 +561,47 @@
 .recruit-wrap__btn:hover .recruit-wrap__btn__arrow {
   transform: translateX(4px);
 }
-
+@media (max-width: 1280px) {
+  .service-wrap__top {
+    gap: 0;
+  }
+  .service-wrap__item {
+    gap: 0;
+  }
+}
+@media (max-width: 1000px) {
+  .service-wrap__top {
+    flex-direction: column;
+    gap: 32px;
+  }
+  .service-wrap__item {
+    flex-direction: column;
+    gap: 16px;
+    padding: 32px 4px;
+  }
+  .service-wrap__ttl {
+    width: 100%;
+    align-items: flex-start;
+  }
+  .service-wrap__item__head {
+    width: 100%;
+    gap: 8px;
+  }
+  .service-wrap__list {
+    width: 100%;
+  }
+  .service-wrap__item__desc {
+    width: 100%;
+    max-width: none;
+  }
+}
 @media (max-width: 720px) {
   .top {
     padding-top: 80px;
   }
 
   .about-wrap {
-    padding: 60px 16px;
+    padding: 60px 0;
     gap: 40px;
   }
   .about-wrap__txt {
@@ -582,28 +615,11 @@
   .service {
     padding: 80px 0;
   }
-  .service-wrap__top {
-    flex-direction: column;
-    gap: 32px;
-  }
-  .service-wrap__ttl {
-    width: 100%;
-    align-items: flex-start;
-  }
   .service-wrap__ttl__main {
     font-size: 56px;
   }
   .service-wrap__list {
     margin-top: 0;
-  }
-  .service-wrap__item {
-    flex-direction: column;
-    gap: 16px;
-    padding: 32px 4px;
-  }
-  .service-wrap__item__head {
-    width: 100%;
-    gap: 8px;
   }
   .service-wrap__item__num {
     font-size: 32px;

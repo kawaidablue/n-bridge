@@ -62,12 +62,14 @@
   font-size: 14px;
   line-height: 1.8;
   color: #000000;
+  font-weight: 500;
 }
 .contact-page-wrap__notice {
   margin: 0 0 32px;
   color: #000000;
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.8;
+  font-weight: 500;
 }
 .contact-page-wrap__detail {
   margin: 0;
@@ -107,8 +109,8 @@
   gap: 12px;
 }
 .contact-form__label {
-  font-size: 14px;
-  font-weight: bold;
+  font-size: 16px;
+  font-weight: 500;
   letter-spacing: 0.04em;
   color: #000000;
 }
@@ -128,7 +130,7 @@
   border-bottom: 1px solid #ccc;
   background: transparent;
   font-family: inherit;
-  font-size: 15px;
+  font-size: 16px;
   color: #1e1e1e;
   transition: border-color 0.3s ease;
   outline: none;
@@ -333,19 +335,143 @@
   color: #aaa;
   font-size: 14px;
 }
-.contact-form input::-webkit-input-placeholder, .contact-form textarea::-webkit-input-placeholder {
+.contact-form input::-webkit-input-placeholder,
+.contact-form textarea::-webkit-input-placeholder {
   color: #aaa;
   font-size: 14px;
 }
-.contact-form input::-moz-placeholder, .contact-form textarea::-moz-placeholder {
+.contact-form input::-moz-placeholder,
+.contact-form textarea::-moz-placeholder {
   color: #aaa;
   font-size: 14px;
 }
-.contact-form input:-ms-input-placeholder, .contact-form textarea:-ms-input-placeholder {
+.contact-form input:-ms-input-placeholder,
+.contact-form textarea:-ms-input-placeholder {
   color: #aaa;
   font-size: 14px;
 }
-.contact-form input::-ms-input-placeholder, .contact-form textarea::-ms-input-placeholder {
+.contact-form input::-ms-input-placeholder,
+.contact-form textarea::-ms-input-placeholder {
+  color: #aaa;
+  font-size: 14px;
+}
+.contact-form input::-webkit-input-placeholder,
+.contact-form textarea::-webkit-input-placeholder {
+  color: #aaa;
+  font-size: 14px;
+}
+.contact-form input::-moz-placeholder,
+.contact-form textarea::-moz-placeholder {
+  color: #aaa;
+  font-size: 14px;
+}
+.contact-form input:-ms-input-placeholder,
+.contact-form textarea:-ms-input-placeholder {
+  color: #aaa;
+  font-size: 14px;
+}
+.contact-form input::-ms-input-placeholder,
+.contact-form textarea::-ms-input-placeholder {
+  color: #aaa;
+  font-size: 14px;
+}
+.contact-form input::-webkit-input-placeholder,
+.contact-form textarea::-webkit-input-placeholder {
+  color: #aaa;
+  font-size: 14px;
+}
+.contact-form input::-moz-placeholder,
+.contact-form textarea::-moz-placeholder {
+  color: #aaa;
+  font-size: 14px;
+}
+.contact-form input:-ms-input-placeholder,
+.contact-form textarea:-ms-input-placeholder {
+  color: #aaa;
+  font-size: 14px;
+}
+.contact-form input::-ms-input-placeholder,
+.contact-form textarea::-ms-input-placeholder {
+  color: #aaa;
+  font-size: 14px;
+}
+.contact-form input::-webkit-input-placeholder,
+.contact-form textarea::-webkit-input-placeholder {
+  color: #aaa;
+  font-size: 14px;
+}
+.contact-form input::-moz-placeholder,
+.contact-form textarea::-moz-placeholder {
+  color: #aaa;
+  font-size: 14px;
+}
+.contact-form input:-ms-input-placeholder,
+.contact-form textarea:-ms-input-placeholder {
+  color: #aaa;
+  font-size: 14px;
+}
+.contact-form input::-ms-input-placeholder,
+.contact-form textarea::-ms-input-placeholder {
+  color: #aaa;
+  font-size: 14px;
+}
+.contact-form input::-webkit-input-placeholder,
+.contact-form textarea::-webkit-input-placeholder {
+  color: #aaa;
+  font-size: 14px;
+}
+.contact-form input::-moz-placeholder,
+.contact-form textarea::-moz-placeholder {
+  color: #aaa;
+  font-size: 14px;
+}
+.contact-form input:-ms-input-placeholder,
+.contact-form textarea:-ms-input-placeholder {
+  color: #aaa;
+  font-size: 14px;
+}
+.contact-form input::-ms-input-placeholder,
+.contact-form textarea::-ms-input-placeholder {
+  color: #aaa;
+  font-size: 14px;
+}
+.contact-form input::-webkit-input-placeholder,
+.contact-form textarea::-webkit-input-placeholder {
+  color: #aaa;
+  font-size: 14px;
+}
+.contact-form input::-moz-placeholder,
+.contact-form textarea::-moz-placeholder {
+  color: #aaa;
+  font-size: 14px;
+}
+.contact-form input:-ms-input-placeholder,
+.contact-form textarea:-ms-input-placeholder {
+  color: #aaa;
+  font-size: 14px;
+}
+.contact-form input::-ms-input-placeholder,
+.contact-form textarea::-ms-input-placeholder {
+  color: #aaa;
+  font-size: 14px;
+}
+.contact-form input::-webkit-input-placeholder,
+.contact-form textarea::-webkit-input-placeholder {
+  color: #aaa;
+  font-size: 14px;
+}
+.contact-form input::-moz-placeholder,
+.contact-form textarea::-moz-placeholder {
+  color: #aaa;
+  font-size: 14px;
+}
+.contact-form input:-ms-input-placeholder,
+.contact-form textarea:-ms-input-placeholder {
+  color: #aaa;
+  font-size: 14px;
+}
+.contact-form input::-ms-input-placeholder,
+.contact-form textarea::-ms-input-placeholder {
   color: #aaa;
   font-size: 14px;
 }

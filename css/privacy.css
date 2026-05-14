@@ -59,7 +59,7 @@
   margin: 0 0 64px;
   display: flex;
   flex-direction: column;
-  gap: 56px;
+  gap: 80px;
 }
 
 .privacy-page-wrap__item {
